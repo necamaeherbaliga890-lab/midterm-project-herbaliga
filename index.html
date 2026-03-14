@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGRICULTURE-Farmer Report Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>🌱AGRICULTURE- Farmer Report Dashboard</h1>
+<p>Farm Monitoring and Crop Tracking System</p>
+
+<div class="nav">
+<button id="showForm">Add Farmer</button>
+<button id="showReports">Reports</button>
+</div>
+</header>
+
+<!-- STATS -->
+<section class="stats">
+
+<div class="stat-card">
+<h2 id="farmCount">0</h2>
+<p>Farmers</p>
+</div>
+
+<div class="stat-card">
+<h2 id="cropCount">0</h2>
+<p>Crop Types</p>
+</div>
+
+<div class="stat-card">
+<h2 id="harvestTotal">0</h2>
+<p>Total Harvest (kg)</p>
+</div>
+
+</section>
+
+<section id="formArea" class="card active">
+
+<h2>Add Farmer Report</h2>
+
+<form id="farmForm">
+
+<input type="text" id="name" placeholder="Farmer Name" required>
+
+<input type="text" id="location" placeholder="Location" required>
+
+<select id="crop">
+<option>Rice</option>
+<option>Corn</option>
+<option>Vegetables</option>
+<option>Sugarcane</option>
+</select>
+
+<input type="number" id="harvest" placeholder="Harvest (kg)">
+
+<textarea id="notes" placeholder="Notes"></textarea>
+
+<button type="submit">Save Report</button>
+
+</form>
+
+</section>
+
+<!-- REPORTS -->
+<section id="reportArea" class="card">
+
+<h2>Farmer Reports</h2>
+
+<input type="text" id="search" placeholder="Search farmer...">
+
+<div id="reportList" class="report-grid"></div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

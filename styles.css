@@ -1,0 +1,184 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+/* NEW YELLOW GREEN BACKGROUND */
+
+body{
+background:linear-gradient(135deg,#d4ff6a,#9acd32,#6bbf3a);
+background-size:400% 400%;
+min-height:100vh;
+color:#355e1a;
+animation:bgMove 10s ease infinite;
+}
+
+/* animated background movement */
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+/* header */
+
+header{
+background:#6aa84f;
+color:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+margin-bottom:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* navigation */
+
+.nav button{
+margin:5px;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+background:#9acd32;
+color:white;
+}
+
+.nav button:hover{
+background:#6aa84f;
+}
+
+/* cards */
+
+.card{
+display:none;
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+animation:fade 0.6s;
+}
+
+.card.active{
+display:block;
+}
+
+/* stats */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-bottom:20px;
+}
+
+.stat-card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-5px) scale(1.05);
+}
+
+.stat-card h2{
+font-size:32px;
+color:#6aa84f;
+}
+
+/* inputs */
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+/* buttons */
+
+button{
+background:#9acd32;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:#6aa84f;
+}
+
+/* reports */
+
+.report-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.report-card{
+background:#f6ffe6;
+padding:15px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+animation:slideUp .6s;
+}
+
+.report-card:hover{
+transform:scale(1.05);
+}
+
+/* progress bar */
+
+.progress{
+background:#ddd;
+border-radius:10px;
+overflow:hidden;
+margin:5px 0;
+}
+
+.progress-bar{
+height:10px;
+background:#9acd32;
+}
+
+/* animations */
+
+@keyframes slideUp{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* dark mode */
+
+.dark{
+background:#121212;
+color:white;
+}
+
+.dark .card,
+.dark .stat-card{
+background:#1e1e1e;
+}
